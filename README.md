@@ -1,42 +1,38 @@
-# Python Projects 🐍
+# Python Projects
 
-A collection of Python programs and projects I'm building while learning Python and exploring its applications.
+Programs I'm building while learning Python, from first exercises to a playable terminal game.
 
-This repository documents my progress as I develop my Python skills through exercises, experiments, and small projects.
+## Conway's Game of Life
 
-## Currently Learning
+A terminal version with a free-play sandbox and a timed population challenge. Move around the board, edit cells, place famous patterns and adjust the speed. Your score grows with the living cells after each generation.
 
-- Python fundamentals
-- Variables and data types
-- Conditions and loops
-- Functions
-- Problem-solving with Python
+```bash
+git clone https://github.com/godlyy06/python-projects.git
+cd python-projects/conways-game
+python3 conways-wayoflife.py
+```
 
-## Projects
+| Key | Action |
+| --- | --- |
+| `W` `A` `S` `D` | Move the cursor |
+| `Space` | Toggle a cell |
+| `P` or `Enter` | Run or pause |
+| `N` | Advance one generation |
+| `1` to `5` | Place a glider, blinker, toad, beacon or pulsar |
+| `+` / `-` | Change the speed |
+| `G` | Randomize the board |
+| `C` | Clear the board |
+| `R` | Restart |
+| `M` | Return to the menu |
+| `Q` | Quit |
 
-- User Configuration Manager
-A User Configuration Manager that allows users to manage their settings such as theme, language, and notifications.
+## More projects
 
-- Encrypt / Decrypt Program 
-This program encodes or decodes messages with a Caesar cipher, preserving letter case and leaving spaces and punctuation unchanged.
+| Project | What it does |
+| --- | --- |
+| [Caesar cipher](caeser-cypher) | Encodes and decodes messages, keeping letter case, spaces and punctuation |
+| [User configuration manager](user-config-manager) | Adds, updates, deletes and shows settings such as theme and language |
 
-- Conway's Game of Life
-A terminal-based version with a free-play sandbox and a timed population
-challenge. Move around the board, edit cells, place famous patterns, adjust
-the simulation speed, and track your score and largest population. Score is
-earned from the living-cell population after each generation.
+## What I'm practicing
 
-Run `python conways-wayoflife.py` from the `conways-game` folder.
-
-Controls:
-- `WASD`: move the cursor; `Space`: toggle a cell
-- `P` or `Enter`: run or pause; `N`: advance one generation
-- `1`-`5`: place a glider, blinker, toad, beacon, or pulsar centered on the cursor
-- `+` / `-`: change simulation speed; `G`: randomize the board
-- `C`: clear the board; `R`: restart; `M`: return to the menu; `Q`: quit
-
-## Future Topics
-
-As I progress, I plan to explore more advanced Python concepts and use Python for different areas of computer science.
-
-> This repository will grow as I continue learning Python.
+Python fundamentals, functions, dictionaries, conditions and loops, and breaking a problem into small steps.
